@@ -1,0 +1,21 @@
+# data ingestion for RAG 
+langchain
+langchain-core
+langchain-community
+
+pypdf       # to read the pdf files 
+pymupdf
+
+#embedding 
+sentence-transformers
+
+#Vectordb 
+faiss-cpu
+chromadb
+
+
+onnxruntime<=1.19.2
+
+# linking with the llm 
+langchain-groq
+python-dotenv
